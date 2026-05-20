@@ -1,0 +1,191 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+.hero{
+    width: 100%;
+    min-height: 100vh;
+
+    background-image: url(imagem/veropa.jpg);
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    padding: 40px 80px;
+}
+
+.overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 80px;
+
+    z-index: 10;
+}
+
+.logo{
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav{
+    display: flex;
+    gap: 40px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #7ed6ff;
+}
+
+.content{
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 1200px;
+}
+
+.content h1{
+    color: white;
+    font-size: 75px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.content > p{
+    color: white;
+    max-width: 700px;
+    line-height: 1.7;
+    font-size: 17px;
+    margin-bottom: 50px;
+}
+
+.cards{
+    display: block;
+    margin-top: 30px;
+}
+
+.card{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    width: 100%;
+    background: transparent;
+    border: none;
+    backdrop-filter: none;
+
+    padding: 0;
+    margin-bottom: 50px;
+
+    color: white;
+    min-height: auto;
+    border-radius: 0;
+}
+
+.card img{
+    width: 320px;
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+
+    flex-shrink: 0;
+}
+
+.card-text{
+    flex: 1;
+}
+
+.card:hover{
+    transform: none;
+}
+
+.card h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.card p{
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 900px;
+}
+
+.card a{
+    color: #7ed6ff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.card a:hover{
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+@media(max-width: 900px){
+
+    .hero{
+        padding: 30px;
+    }
+
+    header{
+        padding: 20px 30px;
+    }
+
+    .content h1{
+        font-size: 70px;
+    }
+
+    .cards{
+        flex-direction: column;
+    }
+
+    .card{
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .card img{
+        width: 100%;
+        height: 250px;
+    }
+
+    nav{
+        gap: 20px;
+    }
+}
